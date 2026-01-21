@@ -20,7 +20,7 @@ I believe in continuous learning, clean documentation, and practical problem-sol
 ### 🔹 Programming & Scripting
 - Python (Basics to Intermediate)
 - Python for Testing
-- Data Structures (Basics)
+- Python for AI
 
 ### 🔹 Database
 - SQL
@@ -28,8 +28,9 @@ I believe in continuous learning, clean documentation, and practical problem-sol
 - SQL for Testing Scenarios
 
 ### 🔹 Cloud & DevOps
-- AWS (EC2, S3, IAM – Fundamentals)
 - Cloud Basics
+- AWS (EC2, S3, IAM – Fundamentals)
+- CI/CD Pipeline
 
 ### 🔹 AI / ML (Learning)
 - Machine Learning Basics
